@@ -1,0 +1,4 @@
+-r requirements.txt
+moto[cloudwatch,ec2,kms,rds,s3,sns,sts]==5.2.7
+pytest==9.2.0
+ruff==0.17.8

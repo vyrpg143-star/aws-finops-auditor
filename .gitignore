@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+/report*.json
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+build/
